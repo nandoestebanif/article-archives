@@ -1,0 +1,12 @@
+{
+ "anotacion": "v3",
+ "semilla": 1,
+ "particion": "runs_local\\humedad_datos\\particion_humedad_v3.csv",
+ "dice": 0.656,
+ "iou": 0.489,
+ "precision": 0.741,
+ "recall": 0.589,
+ "auc_foto": 0.824,
+ "detecta": "23/40",
+ "falsas": "7/65"
+}

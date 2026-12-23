@@ -1,0 +1,12 @@
+{
+ "modelo": "dinov2 ajuste",
+ "anotacion": "original",
+ "semilla": 2,
+ "dice": 0.663,
+ "iou": 0.496,
+ "precision": 0.757,
+ "recall": 0.591,
+ "auc_foto": 0.797,
+ "detecta": "21/47",
+ "falsas": "7/65"
+}

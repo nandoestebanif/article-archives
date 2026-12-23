@@ -1,0 +1,342 @@
+{
+ "V20261217_151508": {
+  "clase": "BAJA",
+  "indice": "13",
+  "P": {
+   "1": "B",
+   "2": "A",
+   "3": "A",
+   "4": "C",
+   "5": "A",
+   "6": "C",
+   "7": "A",
+   "8": "A",
+   "9": "B",
+   "10": "A",
+   "11": "A"
+  },
+  "corregidos": 8,
+  "confirmados": 0,
+  "pisos_modelo": "1",
+  "pisos_propietario": "1",
+  "columnas": "4"
+ },
+ "V20261217_154857": {
+  "clase": "ALTA",
+  "indice": "55",
+  "P": {
+   "1": "C",
+   "2": "B",
+   "3": "A",
+   "4": "D",
+   "5": "D",
+   "6": "B",
+   "7": "D",
+   "8": "B",
+   "9": "B",
+   "10": "A",
+   "11": "D"
+  },
+  "corregidos": 13,
+  "confirmados": 0,
+  "pisos_modelo": "1",
+  "pisos_propietario": "1",
+  "columnas": "4"
+ },
+ "V20261217_164558": {
+  "clase": "ALTA",
+  "indice": null,
+  "P": {
+   "1": "C",
+   "2": "B",
+   "4": "D",
+   "7": "D",
+   "8": "D",
+   "10": "A",
+   "11": "C"
+  },
+  "corregidos": 15,
+  "confirmados": 0,
+  "pisos_modelo": "2",
+  "pisos_propietario": "2",
+  "columnas": "no"
+ },
+ "V20261217_165301": {
+  "clase": "ALTA",
+  "indice": null,
+  "P": {
+   "1": "D",
+   "2": "A",
+   "4": "D",
+   "5": "D"
+  },
+  "corregidos": 11,
+  "confirmados": 0,
+  "pisos_modelo": "2",
+  "pisos_propietario": "2",
+  "columnas": "3"
+ },
+ "V20261217_172032": {
+  "clase": "ALTA",
+  "indice": null,
+  "P": {
+   "1": "C",
+   "2": "A",
+   "4": "B",
+   "7": "D",
+   "8": "D"
+  },
+  "corregidos": 16,
+  "confirmados": 0,
+  "pisos_modelo": "3",
+  "pisos_propietario": "3",
+  "columnas": "0"
+ },
+ "V20261217_172242": {
+  "clase": "ALTA",
+  "indice": null,
+  "P": {
+   "1": "B",
+   "2": "C",
+   "4": "D",
+   "7": "D",
+   "8": "C"
+  },
+  "corregidos": 14,
+  "confirmados": 0,
+  "pisos_modelo": "2",
+  "pisos_propietario": "2",
+  "columnas": "3"
+ },
+ "V20261217_174000": {
+  "clase": "ALTA",
+  "indice": "38",
+  "P": {
+   "1": "B",
+   "2": "A",
+   "3": "B",
+   "4": "D",
+   "5": "A",
+   "6": "C",
+   "7": "C",
+   "8": "A",
+   "9": "B",
+   "10": "A",
+   "11": "D"
+  },
+  "corregidos": 14,
+  "confirmados": 0,
+  "pisos_modelo": "2",
+  "pisos_propietario": "2",
+  "columnas": "4"
+ },
+ "V20261217_174748": {
+  "clase": "ALTA",
+  "indice": null,
+  "P": {
+   "2": "D",
+   "3": "D",
+   "4": "D",
+   "7": "D",
+   "8": "D"
+  },
+  "corregidos": 14,
+  "confirmados": 0,
+  "pisos_modelo": "2",
+  "pisos_propietario": "2",
+  "columnas": "1"
+ },
+ "V20261217_155626": {
+  "clase": "MEDIA",
+  "indice": "15",
+  "P": {
+   "1": "B",
+   "2": "A",
+   "3": "B",
+   "4": "D",
+   "5": "A",
+   "6": "A",
+   "7": "B",
+   "8": "B",
+   "9": "A",
+   "10": "A",
+   "11": "B"
+  },
+  "corregidos": 15,
+  "confirmados": 0,
+  "pisos_modelo": "2",
+  "pisos_propietario": "2",
+  "columnas": "0"
+ },
+ "V20261217_162638": {
+  "clase": "MEDIA",
+  "indice": "22",
+  "P": {
+   "1": "B",
+   "2": "B",
+   "3": "B",
+   "4": "B",
+   "5": "A",
+   "6": "D",
+   "7": "D",
+   "8": "A",
+   "9": "A",
+   "10": "B",
+   "11": "A"
+  },
+  "corregidos": 17,
+  "confirmados": 0,
+  "pisos_modelo": "1",
+  "pisos_propietario": "1",
+  "columnas": "2"
+ },
+ "V20261217_164640": {
+  "clase": "MEDIA",
+  "indice": "27",
+  "P": {
+   "1": "B",
+   "2": "B",
+   "3": "D",
+   "4": "A",
+   "5": "A",
+   "6": "D",
+   "7": "A",
+   "8": "C",
+   "9": "A",
+   "10": "A",
+   "11": "A"
+  },
+  "corregidos": 17,
+  "confirmados": 0,
+  "pisos_modelo": "1",
+  "pisos_propietario": "1",
+  "columnas": "0"
+ },
+ "V20261217_170621": {
+  "clase": "ALTA",
+  "indice": "65",
+  "P": {
+   "1": "C",
+   "2": "B",
+   "3": "C",
+   "4": "D",
+   "5": "B",
+   "6": "D",
+   "7": "D",
+   "8": "D",
+   "9": "B",
+   "10": "D",
+   "11": "D"
+  },
+  "corregidos": 16,
+  "confirmados": 0,
+  "pisos_modelo": "1",
+  "pisos_propietario": "1",
+  "columnas": "0"
+ },
+ "V20261217_172724": {
+  "clase": "MEDIA",
+  "indice": "19",
+  "P": {
+   "1": "B",
+   "2": "B",
+   "3": "B",
+   "4": "B",
+   "5": "B",
+   "6": "D",
+   "7": "A",
+   "8": "C",
+   "9": "B",
+   "10": "C",
+   "11": "A"
+  },
+  "corregidos": 17,
+  "confirmados": 0,
+  "pisos_modelo": "1",
+  "pisos_propietario": "1",
+  "columnas": "4"
+ },
+ "V20261217_155439": {
+  "clase": "MEDIA",
+  "indice": null,
+  "P": {
+   "2": "C",
+   "3": "A",
+   "4": "B",
+   "5": "D",
+   "6": "D",
+   "7": "A",
+   "8": "B",
+   "10": "A",
+   "11": "A"
+  },
+  "corregidos": 13,
+  "confirmados": 0,
+  "pisos_modelo": "1",
+  "pisos_propietario": "1",
+  "columnas": "3",
+  "indice_rango": [
+   "26",
+   "32"
+  ]
+ },
+ "V20261217_163258": {
+  "clase": "MEDIA",
+  "indice": "24",
+  "P": {
+   "1": "A",
+   "2": "A",
+   "3": "B",
+   "4": "B",
+   "5": "D",
+   "6": "C",
+   "7": "A",
+   "8": "B",
+   "9": "B",
+   "10": "A",
+   "11": "B"
+  },
+  "corregidos": 9,
+  "confirmados": 0,
+  "pisos_modelo": "1",
+  "pisos_propietario": "1",
+  "columnas": "4"
+ },
+ "V20261217_165451": {
+  "clase": "BAJA",
+  "indice": "14",
+  "P": {
+   "1": "A",
+   "2": "A",
+   "3": "A",
+   "4": "B",
+   "5": "A",
+   "6": "D",
+   "7": "A",
+   "8": "A",
+   "9": "B",
+   "10": "D",
+   "11": "A"
+  },
+  "cambiados_a_mano": 4
+ },
+ "V20261217_172842": {
+  "clase": "ALTA",
+  "indice": null,
+  "P": {
+   "1": "D",
+   "2": "B",
+   "5": "D",
+   "6": "C",
+   "7": "A",
+   "9": "B",
+   "10": "D",
+   "11": "D"
+  },
+  "cambiados_a_mano": 0,
+  "indice_rango": [
+   "51",
+   "75"
+  ]
+ }
+}

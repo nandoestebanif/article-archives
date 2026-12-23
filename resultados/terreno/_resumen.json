@@ -1,0 +1,38 @@
+{
+ "dtm_validos_pct": 75.7,
+ "dsm_validos_pct": 58.8,
+ "suelo_medido_pct_del_dtm": 71.4,
+ "pendiente_5m_en_huella": {
+  "<=10": 4.6,
+  "10-30": 35.7,
+  "30-50": 25.0,
+  ">50": 34.7
+ },
+ "ndsm_p50_p99": [
+  0.01,
+  6.27
+ ],
+ "cota_min_max": [
+  625.7,
+  789.1
+ ],
+ "huellas": 0,
+ "motivos": {
+  "ladera: el DTM se subió a los techos, altura sin dato": 28,
+  "área grande: puede ser más de una casa": 25,
+  "bloque de casas pegadas": 2,
+  "poco suelo medido alrededor: pendiente poco confiable": 3,
+  "sin pendiente": 1
+ },
+ "teselas": 68,
+ "grilla": {
+  "nx": 666,
+  "ny": 1270,
+  "bounds": [
+   300335.423,
+   8675083.268,
+   300668.423,
+   8675718.268
+  ]
+ }
+}

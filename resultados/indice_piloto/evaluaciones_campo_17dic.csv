@@ -1,0 +1,22 @@
+﻿id,fuente,inspector,clase,ivn_min,ivn_max,lat,lon,direccion,es_prueba,nota
+V20261216_121928,servidor,otro,no determinable,3.3,100,-11.977,-76.833,,si,ensayo del 16-dic (sin datos)
+V20261216_130348,servidor,otro,INCOMPLETA,3.3,100,-11.977,-76.833,,si,ensayo del 16-dic (sin datos)
+V20261216_172605,servidor,otro,ALTA,52.9,52.9,-11.978,-76.832,,revisar,id del 16-dic reenviado el 18-dic 11:24
+V20261217_155626,servidor+pdf,U3,MEDIA,15.0,15.0,-11.978,-76.832,,no,
+V20261217_162638,servidor+pdf,U3,MEDIA,22.2,22.2,-11.978,-76.832,,no,
+V20261217_164640,servidor+pdf,U3,MEDIA,26.8,26.8,-11.979,-76.832,,no,
+V20261217_164558,servidor,U2,ALTA,38.9,64.4,-11.978,-76.832,,no,
+V20261217_172032,servidor,U2,ALTA,36.9,64.4,-11.979,-76.831,,no,
+V20261217_154857,servidor,U2,ALTA,54.6,54.6,-11.977,-76.832,,no,
+V20261217_174748,servidor,U2,ALTA,48.7,81.7,-11.978,-76.831,,no,
+V20261217_163258,servidor+pdf,U1,MEDIA,23.5,23.5,-11.977,-76.833,,no,antes INCOMPLETA en el servidor; ficha PDF del celular (23-dic) completa: MEDIA
+V20261217_172842,servidor+pdf,U1,ALTA,51,75,-11.977,-76.833,,no,"ficha completada despues de la jornada (21-dic); antes INCOMPLETA. GPS de la ficha a 1,5 km del resto: revisar"
+V20261217_171415,servidor,U5,ALTA,35.9,35.9,-11.977,-76.832,,no,
+V20261217_151508,servidor,U4,BAJA,13.4,13.4,-11.977,-76.832,,no,antes INCOMPLETA
+V20261217_165301,servidor,U4,ALTA,48.4,89.2,-11.978,-76.831,,no,
+V20261217_172242,servidor,U4,ALTA,39.9,68.6,-11.978,-76.832,,no,
+V20261217_174000,servidor,U4,ALTA,37.6,37.6,-11.979,-76.831,,no,
+V20261217_155439,servidor+pdf,U1,MEDIA,25.8,32.4,-11.977,-76.833,,no,
+V20261217_165451,servidor+pdf,U1,BAJA,13.7,13.7,-11.977,-76.832,,no,ficha completada despues de la jornada (21-dic); antes INCOMPLETA. Misma casa que 171415 (ALTA 35.9)
+V20261217_170621,pdf (solo celular),,ALTA,54.9,72.5,-11.980075,-76.831573,mz p lt 3,no,ficha PDF; P3_N quedo en 3 pisos aunque la casa es de 1 (alerta falsa de ladrillo artesanal) · P3 sin dato (la ficha lo calculo con 3 pisos; la casa tiene 1)
+V20261217_172724,pdf (solo celular),,MEDIA,17.0,34.6,-11.980321,-76.830900,mz t lt 25,no,ficha PDF; GPS +-114 m; misma alerta falsa de 3 pisos · P3 sin dato (la ficha lo calculo con 3 pisos; la casa tiene 1)

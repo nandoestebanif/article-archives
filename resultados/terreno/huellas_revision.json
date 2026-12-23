@@ -1,0 +1,1766 @@
+{
+"1": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"2": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"3": {
+"revisar": false,
+"motivo_revision": ""
+},
+"4": {
+"revisar": false,
+"motivo_revision": ""
+},
+"5": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"6": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"7": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"8": {
+"revisar": false,
+"motivo_revision": ""
+},
+"9": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"10": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"11": {
+"revisar": false,
+"motivo_revision": ""
+},
+"12": {
+"revisar": false,
+"motivo_revision": ""
+},
+"13": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"14": {
+"revisar": false,
+"motivo_revision": ""
+},
+"15": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"16": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"17": {
+"revisar": false,
+"motivo_revision": ""
+},
+"18": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"19": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"20": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"21": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas"
+},
+"22": {
+"revisar": false,
+"motivo_revision": ""
+},
+"23": {
+"revisar": false,
+"motivo_revision": ""
+},
+"24": {
+"revisar": false,
+"motivo_revision": ""
+},
+"25": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"26": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"27": {
+"revisar": false,
+"motivo_revision": ""
+},
+"28": {
+"revisar": false,
+"motivo_revision": ""
+},
+"29": {
+"revisar": false,
+"motivo_revision": ""
+},
+"30": {
+"revisar": false,
+"motivo_revision": ""
+},
+"31": {
+"revisar": false,
+"motivo_revision": ""
+},
+"32": {
+"revisar": false,
+"motivo_revision": ""
+},
+"33": {
+"revisar": false,
+"motivo_revision": ""
+},
+"34": {
+"revisar": false,
+"motivo_revision": ""
+},
+"35": {
+"revisar": false,
+"motivo_revision": ""
+},
+"36": {
+"revisar": false,
+"motivo_revision": ""
+},
+"37": {
+"revisar": false,
+"motivo_revision": ""
+},
+"38": {
+"revisar": false,
+"motivo_revision": ""
+},
+"39": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"40": {
+"revisar": false,
+"motivo_revision": ""
+},
+"41": {
+"revisar": false,
+"motivo_revision": ""
+},
+"42": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"43": {
+"revisar": false,
+"motivo_revision": ""
+},
+"44": {
+"revisar": false,
+"motivo_revision": ""
+},
+"45": {
+"revisar": false,
+"motivo_revision": ""
+},
+"46": {
+"revisar": false,
+"motivo_revision": ""
+},
+"47": {
+"revisar": false,
+"motivo_revision": ""
+},
+"48": {
+"revisar": false,
+"motivo_revision": ""
+},
+"49": {
+"revisar": false,
+"motivo_revision": ""
+},
+"50": {
+"revisar": false,
+"motivo_revision": ""
+},
+"51": {
+"revisar": false,
+"motivo_revision": ""
+},
+"52": {
+"revisar": false,
+"motivo_revision": ""
+},
+"53": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"54": {
+"revisar": false,
+"motivo_revision": ""
+},
+"55": {
+"revisar": false,
+"motivo_revision": ""
+},
+"56": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"57": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"58": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"59": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas"
+},
+"60": {
+"revisar": false,
+"motivo_revision": ""
+},
+"61": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"62": {
+"revisar": false,
+"motivo_revision": ""
+},
+"63": {
+"revisar": false,
+"motivo_revision": ""
+},
+"64": {
+"revisar": false,
+"motivo_revision": ""
+},
+"65": {
+"revisar": false,
+"motivo_revision": ""
+},
+"66": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas"
+},
+"67": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas"
+},
+"68": {
+"revisar": false,
+"motivo_revision": ""
+},
+"69": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"70": {
+"revisar": false,
+"motivo_revision": ""
+},
+"71": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"72": {
+"revisar": false,
+"motivo_revision": ""
+},
+"73": {
+"revisar": false,
+"motivo_revision": ""
+},
+"74": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"75": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos"
+},
+"76": {
+"revisar": false,
+"motivo_revision": ""
+},
+"77": {
+"revisar": false,
+"motivo_revision": ""
+},
+"78": {
+"revisar": false,
+"motivo_revision": ""
+},
+"79": {
+"revisar": false,
+"motivo_revision": ""
+},
+"80": {
+"revisar": false,
+"motivo_revision": ""
+},
+"81": {
+"revisar": false,
+"motivo_revision": ""
+},
+"82": {
+"revisar": false,
+"motivo_revision": ""
+},
+"83": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"84": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"85": {
+"revisar": false,
+"motivo_revision": ""
+},
+"86": {
+"revisar": false,
+"motivo_revision": ""
+},
+"87": {
+"revisar": false,
+"motivo_revision": ""
+},
+"88": {
+"revisar": false,
+"motivo_revision": ""
+},
+"89": {
+"revisar": false,
+"motivo_revision": ""
+},
+"90": {
+"revisar": false,
+"motivo_revision": ""
+},
+"91": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas"
+},
+"92": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos"
+},
+"93": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"94": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"95": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos"
+},
+"96": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"97": {
+"revisar": false,
+"motivo_revision": ""
+},
+"98": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"99": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas"
+},
+"100": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"101": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"102": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"103": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"104": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"105": {
+"revisar": false,
+"motivo_revision": ""
+},
+"106": {
+"revisar": true,
+"motivo_revision": "el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"107": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"108": {
+"revisar": false,
+"motivo_revision": ""
+},
+"109": {
+"revisar": false,
+"motivo_revision": ""
+},
+"110": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"111": {
+"revisar": false,
+"motivo_revision": ""
+},
+"112": {
+"revisar": false,
+"motivo_revision": ""
+},
+"113": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"114": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"115": {
+"revisar": false,
+"motivo_revision": ""
+},
+"116": {
+"revisar": false,
+"motivo_revision": ""
+},
+"117": {
+"revisar": false,
+"motivo_revision": ""
+},
+"118": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"119": {
+"revisar": false,
+"motivo_revision": ""
+},
+"120": {
+"revisar": false,
+"motivo_revision": ""
+},
+"121": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"122": {
+"revisar": false,
+"motivo_revision": ""
+},
+"123": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"124": {
+"revisar": false,
+"motivo_revision": ""
+},
+"125": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"126": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas"
+},
+"127": {
+"revisar": false,
+"motivo_revision": ""
+},
+"128": {
+"revisar": false,
+"motivo_revision": ""
+},
+"129": {
+"revisar": false,
+"motivo_revision": ""
+},
+"130": {
+"revisar": false,
+"motivo_revision": ""
+},
+"131": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"132": {
+"revisar": false,
+"motivo_revision": ""
+},
+"133": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"134": {
+"revisar": false,
+"motivo_revision": ""
+},
+"135": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"136": {
+"revisar": false,
+"motivo_revision": ""
+},
+"137": {
+"revisar": false,
+"motivo_revision": ""
+},
+"138": {
+"revisar": false,
+"motivo_revision": ""
+},
+"139": {
+"revisar": false,
+"motivo_revision": ""
+},
+"140": {
+"revisar": false,
+"motivo_revision": ""
+},
+"141": {
+"revisar": false,
+"motivo_revision": ""
+},
+"142": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"143": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"144": {
+"revisar": false,
+"motivo_revision": ""
+},
+"145": {
+"revisar": false,
+"motivo_revision": ""
+},
+"146": {
+"revisar": false,
+"motivo_revision": ""
+},
+"147": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"148": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas"
+},
+"149": {
+"revisar": false,
+"motivo_revision": ""
+},
+"150": {
+"revisar": false,
+"motivo_revision": ""
+},
+"151": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"152": {
+"revisar": false,
+"motivo_revision": ""
+},
+"153": {
+"revisar": false,
+"motivo_revision": ""
+},
+"154": {
+"revisar": false,
+"motivo_revision": ""
+},
+"155": {
+"revisar": false,
+"motivo_revision": ""
+},
+"156": {
+"revisar": false,
+"motivo_revision": ""
+},
+"157": {
+"revisar": false,
+"motivo_revision": ""
+},
+"158": {
+"revisar": false,
+"motivo_revision": ""
+},
+"159": {
+"revisar": false,
+"motivo_revision": ""
+},
+"160": {
+"revisar": false,
+"motivo_revision": ""
+},
+"161": {
+"revisar": false,
+"motivo_revision": ""
+},
+"162": {
+"revisar": false,
+"motivo_revision": ""
+},
+"163": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"164": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"165": {
+"revisar": false,
+"motivo_revision": ""
+},
+"166": {
+"revisar": false,
+"motivo_revision": ""
+},
+"167": {
+"revisar": false,
+"motivo_revision": ""
+},
+"168": {
+"revisar": false,
+"motivo_revision": ""
+},
+"169": {
+"revisar": false,
+"motivo_revision": ""
+},
+"170": {
+"revisar": false,
+"motivo_revision": ""
+},
+"171": {
+"revisar": false,
+"motivo_revision": ""
+},
+"172": {
+"revisar": false,
+"motivo_revision": ""
+},
+"173": {
+"revisar": false,
+"motivo_revision": ""
+},
+"174": {
+"revisar": false,
+"motivo_revision": ""
+},
+"175": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"176": {
+"revisar": false,
+"motivo_revision": ""
+},
+"177": {
+"revisar": false,
+"motivo_revision": ""
+},
+"178": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"179": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas"
+},
+"180": {
+"revisar": false,
+"motivo_revision": ""
+},
+"181": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"182": {
+"revisar": false,
+"motivo_revision": ""
+},
+"183": {
+"revisar": false,
+"motivo_revision": ""
+},
+"184": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"185": {
+"revisar": false,
+"motivo_revision": ""
+},
+"186": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"187": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"188": {
+"revisar": false,
+"motivo_revision": ""
+},
+"189": {
+"revisar": false,
+"motivo_revision": ""
+},
+"190": {
+"revisar": false,
+"motivo_revision": ""
+},
+"191": {
+"revisar": false,
+"motivo_revision": ""
+},
+"192": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"193": {
+"revisar": false,
+"motivo_revision": ""
+},
+"194": {
+"revisar": false,
+"motivo_revision": ""
+},
+"195": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"196": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"197": {
+"revisar": false,
+"motivo_revision": ""
+},
+"198": {
+"revisar": false,
+"motivo_revision": ""
+},
+"199": {
+"revisar": false,
+"motivo_revision": ""
+},
+"200": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"201": {
+"revisar": false,
+"motivo_revision": ""
+},
+"202": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"203": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"204": {
+"revisar": false,
+"motivo_revision": ""
+},
+"205": {
+"revisar": false,
+"motivo_revision": ""
+},
+"206": {
+"revisar": true,
+"motivo_revision": "el contorno no coincide con el de las alturas · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"207": {
+"revisar": false,
+"motivo_revision": ""
+},
+"208": {
+"revisar": false,
+"motivo_revision": ""
+},
+"209": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"210": {
+"revisar": false,
+"motivo_revision": ""
+},
+"211": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"212": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"213": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"214": {
+"revisar": false,
+"motivo_revision": ""
+},
+"215": {
+"revisar": false,
+"motivo_revision": ""
+},
+"216": {
+"revisar": false,
+"motivo_revision": ""
+},
+"217": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas"
+},
+"218": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"219": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"220": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"221": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"222": {
+"revisar": false,
+"motivo_revision": ""
+},
+"223": {
+"revisar": false,
+"motivo_revision": ""
+},
+"224": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"225": {
+"revisar": false,
+"motivo_revision": ""
+},
+"226": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"227": {
+"revisar": false,
+"motivo_revision": ""
+},
+"228": {
+"revisar": false,
+"motivo_revision": ""
+},
+"229": {
+"revisar": false,
+"motivo_revision": ""
+},
+"230": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas"
+},
+"231": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas"
+},
+"232": {
+"revisar": false,
+"motivo_revision": ""
+},
+"233": {
+"revisar": false,
+"motivo_revision": ""
+},
+"234": {
+"revisar": false,
+"motivo_revision": ""
+},
+"235": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"236": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"237": {
+"revisar": false,
+"motivo_revision": ""
+},
+"238": {
+"revisar": false,
+"motivo_revision": ""
+},
+"239": {
+"revisar": false,
+"motivo_revision": ""
+},
+"240": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"241": {
+"revisar": false,
+"motivo_revision": ""
+},
+"242": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"243": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"244": {
+"revisar": false,
+"motivo_revision": ""
+},
+"245": {
+"revisar": false,
+"motivo_revision": ""
+},
+"246": {
+"revisar": false,
+"motivo_revision": ""
+},
+"247": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"248": {
+"revisar": false,
+"motivo_revision": ""
+},
+"249": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"250": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"251": {
+"revisar": false,
+"motivo_revision": ""
+},
+"252": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"253": {
+"revisar": false,
+"motivo_revision": ""
+},
+"254": {
+"revisar": false,
+"motivo_revision": ""
+},
+"255": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos"
+},
+"256": {
+"revisar": false,
+"motivo_revision": ""
+},
+"257": {
+"revisar": false,
+"motivo_revision": ""
+},
+"258": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"259": {
+"revisar": false,
+"motivo_revision": ""
+},
+"260": {
+"revisar": false,
+"motivo_revision": ""
+},
+"261": {
+"revisar": false,
+"motivo_revision": ""
+},
+"262": {
+"revisar": false,
+"motivo_revision": ""
+},
+"263": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"264": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"265": {
+"revisar": false,
+"motivo_revision": ""
+},
+"266": {
+"revisar": false,
+"motivo_revision": ""
+},
+"267": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"268": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"269": {
+"revisar": false,
+"motivo_revision": ""
+},
+"270": {
+"revisar": false,
+"motivo_revision": ""
+},
+"271": {
+"revisar": false,
+"motivo_revision": ""
+},
+"272": {
+"revisar": false,
+"motivo_revision": ""
+},
+"273": {
+"revisar": false,
+"motivo_revision": ""
+},
+"274": {
+"revisar": false,
+"motivo_revision": ""
+},
+"275": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"276": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"277": {
+"revisar": false,
+"motivo_revision": ""
+},
+"278": {
+"revisar": false,
+"motivo_revision": ""
+},
+"279": {
+"revisar": false,
+"motivo_revision": ""
+},
+"280": {
+"revisar": false,
+"motivo_revision": ""
+},
+"281": {
+"revisar": false,
+"motivo_revision": ""
+},
+"282": {
+"revisar": false,
+"motivo_revision": ""
+},
+"283": {
+"revisar": false,
+"motivo_revision": ""
+},
+"284": {
+"revisar": false,
+"motivo_revision": ""
+},
+"285": {
+"revisar": false,
+"motivo_revision": ""
+},
+"286": {
+"revisar": false,
+"motivo_revision": ""
+},
+"287": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"288": {
+"revisar": false,
+"motivo_revision": ""
+},
+"289": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"290": {
+"revisar": false,
+"motivo_revision": ""
+},
+"291": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"292": {
+"revisar": false,
+"motivo_revision": ""
+},
+"293": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"294": {
+"revisar": false,
+"motivo_revision": ""
+},
+"295": {
+"revisar": false,
+"motivo_revision": ""
+},
+"296": {
+"revisar": false,
+"motivo_revision": ""
+},
+"297": {
+"revisar": false,
+"motivo_revision": ""
+},
+"298": {
+"revisar": false,
+"motivo_revision": ""
+},
+"299": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"300": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"301": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"302": {
+"revisar": false,
+"motivo_revision": ""
+},
+"303": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"304": {
+"revisar": false,
+"motivo_revision": ""
+},
+"305": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"306": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"307": {
+"revisar": false,
+"motivo_revision": ""
+},
+"308": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"309": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"310": {
+"revisar": false,
+"motivo_revision": ""
+},
+"311": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"312": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"313": {
+"revisar": false,
+"motivo_revision": ""
+},
+"314": {
+"revisar": false,
+"motivo_revision": ""
+},
+"315": {
+"revisar": false,
+"motivo_revision": ""
+},
+"316": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"317": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"318": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"319": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"320": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"321": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"322": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"323": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"324": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"325": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"326": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"327": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"328": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"329": {
+"revisar": false,
+"motivo_revision": ""
+},
+"330": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"331": {
+"revisar": false,
+"motivo_revision": ""
+},
+"332": {
+"revisar": false,
+"motivo_revision": ""
+},
+"333": {
+"revisar": false,
+"motivo_revision": ""
+},
+"334": {
+"revisar": false,
+"motivo_revision": ""
+},
+"335": {
+"revisar": false,
+"motivo_revision": ""
+},
+"336": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"337": {
+"revisar": false,
+"motivo_revision": ""
+},
+"338": {
+"revisar": false,
+"motivo_revision": ""
+},
+"339": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas"
+},
+"340": {
+"revisar": false,
+"motivo_revision": ""
+},
+"341": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"342": {
+"revisar": false,
+"motivo_revision": ""
+},
+"343": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas"
+},
+"344": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas"
+},
+"345": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"346": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"347": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"348": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"349": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos"
+},
+"350": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"351": {
+"revisar": false,
+"motivo_revision": ""
+},
+"352": {
+"revisar": true,
+"motivo_revision": "el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos"
+},
+"353": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"354": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"355": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"356": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas"
+},
+"357": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"358": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"359": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"360": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"361": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"362": {
+"revisar": false,
+"motivo_revision": ""
+},
+"363": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"364": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"365": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"366": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"367": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"368": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"369": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"370": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"371": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"372": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"373": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"374": {
+"revisar": false,
+"motivo_revision": ""
+},
+"375": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas"
+},
+"376": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"377": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"378": {
+"revisar": false,
+"motivo_revision": ""
+},
+"379": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"380": {
+"revisar": false,
+"motivo_revision": ""
+},
+"381": {
+"revisar": false,
+"motivo_revision": ""
+},
+"382": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"383": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"384": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"385": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"386": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"387": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"388": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"389": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos"
+},
+"390": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"391": {
+"revisar": false,
+"motivo_revision": ""
+},
+"392": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"393": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"394": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"395": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"396": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"397": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"398": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"399": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"400": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"401": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"402": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"403": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"404": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"405": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"406": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"407": {
+"revisar": false,
+"motivo_revision": ""
+},
+"408": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"409": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas"
+},
+"410": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"411": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas"
+},
+"412": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"413": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"414": {
+"revisar": false,
+"motivo_revision": ""
+},
+"415": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"416": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas"
+},
+"417": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"418": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"419": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"420": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"421": {
+"revisar": false,
+"motivo_revision": ""
+},
+"422": {
+"revisar": false,
+"motivo_revision": ""
+},
+"423": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos"
+},
+"424": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"425": {
+"revisar": false,
+"motivo_revision": ""
+},
+"426": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"427": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"428": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"429": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"430": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"431": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"432": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas"
+},
+"433": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"434": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"435": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · el techo medido es mucho más grande: puede ser más de una casa"
+},
+"436": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"437": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"438": {
+"revisar": false,
+"motivo_revision": ""
+},
+"439": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+},
+"440": {
+"revisar": true,
+"motivo_revision": "el área cambia más de 20 % según las alturas · el contorno no coincide con el de las alturas · casas pegadas: el contorno puede juntar dos"
+},
+"441": {
+"revisar": true,
+"motivo_revision": "no se ve techo en el modelo de alturas (ladera, terraza o techo bajo)"
+}
+}

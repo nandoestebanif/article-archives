@@ -1,0 +1,2 @@
+const fs=require('fs'),p=require('path'),{Resvg}=require('@resvg/resvg-js');const o=p.join(__dirname,'salida');
+for(const f of fs.readdirSync(o).filter(x=>x.endsWith('.svg')))fs.writeFileSync(p.join(o,f.replace('.svg','.png')),new Resvg(fs.readFileSync(p.join(o,f)),{fitTo:{mode:'width',value:3898},background:'white',font:{loadSystemFonts:true,defaultFontFamily:'Times New Roman'}}).render().asPng());

@@ -1,0 +1,47 @@
+{
+ "candidatas": 441,
+ "con_contorno_ndsm": 267,
+ "sin_techo_ndsm": 174,
+ "revisar": 161,
+ "ok": 106,
+ "dif_area_pct": {
+  "mediana": -11.5,
+  "media_abs": 30.5,
+  "mediana_abs": 25.6,
+  "p90_abs": 61.7
+ },
+ "iou": {
+  "mediana": 0.693,
+  "p10": 0.391,
+  "menor_0_6": 81,
+  "mayor_0_8": 82
+ },
+ "dif_mas_20": 153,
+ "une_varias": 162,
+ "mancha_grande": 112,
+ "nuevas": 30,
+ "nuevas_sin_banderas": 18,
+ "corregidas": null,
+ "por_origen_v2": {
+  "n": 353,
+  "con_techo": 255,
+  "revisar": 151
+ },
+ "por_origen_modelo_casas": {
+  "n": 88,
+  "con_techo": 12,
+  "revisar": 10
+ },
+ "en_zona_dudosa": {
+  "n": 76,
+  "sin_techo": 46,
+  "revisar": 19,
+  "iou_mediana": 0.68
+ },
+ "fuera_zona_dudosa": {
+  "n": 365,
+  "sin_techo": 128,
+  "revisar": 142,
+  "iou_mediana": 0.693
+ }
+}

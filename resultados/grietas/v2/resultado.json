@@ -1,0 +1,13 @@
+{
+ "base (descarga/best.pt)": {
+  "iou_roboflow_retenido": 0.441,
+  "reales_con_grieta": "20/24",
+  "sanos_y_confusores": "11/65"
+ },
+ "nuevo (mejor época)": {
+  "iou_roboflow_retenido": 0.505,
+  "reales_con_grieta": "20/24",
+  "sanos_y_confusores": "20/65"
+ },
+ "minutos": 126.2
+}
