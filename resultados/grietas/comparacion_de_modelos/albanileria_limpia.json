@@ -1,0 +1,34 @@
+{
+ "deeplabv3p_effb3_fix|limpias": {
+  "n": 72,
+  "dice": 0.6705045013904819,
+  "iou": 0.5043300275117468,
+  "n_sanas": 117,
+  "fotos": 60,
+  "px": 1.9814743954911191
+ },
+ "deeplabv3p_effb3_fix|compartidas": {
+  "n": 84,
+  "dice": 0.7894773678939049,
+  "iou": 0.6521789406946931,
+  "n_sanas": 37,
+  "fotos": 17,
+  "px": 1.190948486328125
+ },
+ "deeplab_mampo|limpias": {
+  "n": 72,
+  "dice": 0.8113107734730253,
+  "iou": 0.6825255545080137,
+  "n_sanas": 117,
+  "fotos": 6,
+  "px": 0.5554818699502537
+ },
+ "deeplab_mampo|compartidas": {
+  "n": 84,
+  "dice": 0.9179796738152205,
+  "iou": 0.8483941120145414,
+  "n_sanas": 37,
+  "fotos": 0,
+  "px": 0.0
+ }
+}
