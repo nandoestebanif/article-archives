@@ -1,0 +1,58 @@
+[
+ {
+  "epoca": 1,
+  "perdida": 0.5754952039168432,
+  "iou_roboflow_retenido": 0.472,
+  "reales_con_grieta": "21/24",
+  "sanos_y_confusores": "28/65"
+ },
+ {
+  "epoca": 2,
+  "perdida": 0.5154197612634072,
+  "iou_roboflow_retenido": 0.488,
+  "reales_con_grieta": "21/24",
+  "sanos_y_confusores": "21/65"
+ },
+ {
+  "epoca": 3,
+  "perdida": 0.49148207095953134,
+  "iou_roboflow_retenido": 0.494,
+  "reales_con_grieta": "20/24",
+  "sanos_y_confusores": "22/65"
+ },
+ {
+  "epoca": 4,
+  "perdida": 0.4803333227451031,
+  "iou_roboflow_retenido": 0.501,
+  "reales_con_grieta": "20/24",
+  "sanos_y_confusores": "20/65"
+ },
+ {
+  "epoca": 5,
+  "perdida": 0.4712810994570072,
+  "iou_roboflow_retenido": 0.503,
+  "reales_con_grieta": "20/24",
+  "sanos_y_confusores": "20/65"
+ },
+ {
+  "epoca": 6,
+  "perdida": 0.4652714272645804,
+  "iou_roboflow_retenido": 0.505,
+  "reales_con_grieta": "20/24",
+  "sanos_y_confusores": "20/65"
+ },
+ {
+  "epoca": 7,
+  "perdida": 0.46371074892007386,
+  "iou_roboflow_retenido": 0.505,
+  "reales_con_grieta": "20/24",
+  "sanos_y_confusores": "20/65"
+ },
+ {
+  "epoca": 8,
+  "perdida": 0.4635562982467505,
+  "iou_roboflow_retenido": 0.505,
+  "reales_con_grieta": "20/24",
+  "sanos_y_confusores": "20/65"
+ }
+]

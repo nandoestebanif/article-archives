@@ -1,0 +1,708 @@
+{
+ "sha": "cb36162e46a51d945f4f3a81c16db33eb884b9d4763acbbc1a0452cbab751b4f",
+ "reglas": "Mide los modelos de acero_v1 (sin tocarlos) en las fotos propias que tienen acero marcado en Roboflow (Patologias.v1i, exportado el 4-dic-2026).\nReglas fijadas ANTES de ver resultados:\n  máscara: 'oxidacion' (= acero expuesto) -> 1; 'cangrejera' -> no se cuenta (255) salvo donde hay oxidación dentro; 'ignorar' -> no se cuenta; 'humedad' y el resto -> 0.\n  por píxel: IoU, precisión y exhaustividad sumando las 10 fotos con oxidación; también por tanda (10:31, 11:18, 11:25), porque son 2-3 lugares.\n  por foto: positivas = 10 fotos con oxidación; negativas = 15 fotos del mismo export que solo tienen humedad (se anotaron patologías y no se marcó acero).\n            \"tiene acero\" si el modelo marca >= 0,1 % de la foto (misma regla que acero_v1). Las 4 fotos de la carpeta sin máscara no entran.\n  Lado mayor 1024, umbral 0,5, con espejo (igual que acero_v1). Es una muestra MUY chica: se informa como tal.\nUso: acero_propias_eval.py ver | medir     (python -I)",
+ "R": {
+  "0": {
+   "tabla": {
+    "todas": {
+     "fotos": 10,
+     "iou": 0.48919820545266307,
+     "precision": 0.6663323984268501,
+     "exhaustividad": 0.6479165079606917
+    },
+    "10:31": {
+     "fotos": 3,
+     "iou": 0.3094765967258474,
+     "precision": 0.6620955011838989,
+     "exhaustividad": 0.36752464403066815
+    },
+    "11:18": {
+     "fotos": 5,
+     "iou": 0.5328209569170816,
+     "precision": 0.633765096696109,
+     "exhaustividad": 0.7698636136136137
+    },
+    "11:25": {
+     "fotos": 2,
+     "iou": 0.5879821569141958,
+     "precision": 0.7543765149474818,
+     "exhaustividad": 0.7272019212046472
+    },
+    "por_foto": {
+     "detecta": "9/10",
+     "falsas_alarmas": "0/15"
+    }
+   },
+   "fotos": {
+    "20260910_113020.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_110542.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_103115.jpg": {
+     "acero": true,
+     "tanda": "10:31",
+     "marca": 0.002083672417534722,
+     "tp": 676,
+     "fp": 553,
+     "fn": 4159
+    },
+    "20260910_111809.jpg": {
+     "acero": true,
+     "tanda": "11:18",
+     "marca": 0.028032090928819444,
+     "tp": 10462,
+     "fp": 6072,
+     "fn": 1751
+    },
+    "20260910_112658.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_103118.jpg": {
+     "acero": true,
+     "tanda": "10:31",
+     "marca": 0.008394029405381944,
+     "tp": 3097,
+     "fp": 1854,
+     "fn": 5147
+    },
+    "20260910_111811.jpg": {
+     "acero": true,
+     "tanda": "11:18",
+     "marca": 0.008936564127604166,
+     "tp": 2597,
+     "fp": 2674,
+     "fn": 1055
+    },
+    "20260910_112851.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_113017.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_113021.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_105901.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 1.3563368055555555e-05,
+     "tp": 0,
+     "fp": 8,
+     "fn": 0
+    },
+    "20260910_105900.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_115726.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0005340576171875,
+     "tp": 0,
+     "fp": 315,
+     "fn": 0
+    },
+    "20260910_115728.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_113124.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_110542-0-.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_111805.jpg": {
+     "acero": true,
+     "tanda": "11:18",
+     "marca": 0.012951321072048612,
+     "tp": 5398,
+     "fp": 2241,
+     "fn": 209
+    },
+    "20260910_112533.jpg": {
+     "acero": true,
+     "tanda": "11:25",
+     "marca": 0.011927286783854166,
+     "tp": 5230,
+     "fp": 1805,
+     "fn": 1597
+    },
+    "20260910_113121.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_112438.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_111812.jpg": {
+     "acero": true,
+     "tanda": "11:18",
+     "marca": 0.017840915256076388,
+     "tp": 6019,
+     "fp": 3062,
+     "fn": 3043
+    },
+    "20260910_111801.jpg": {
+     "acero": true,
+     "tanda": "11:18",
+     "marca": 0.0005221896701388889,
+     "tp": 135,
+     "fp": 173,
+     "fn": 1299
+    },
+    "20260910_115731.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_112537.jpg": {
+     "acero": true,
+     "tanda": "11:25",
+     "marca": 0.013253106011284722,
+     "tp": 5974,
+     "fp": 1843,
+     "fn": 2606
+    },
+    "20260910_103107.jpg": {
+     "acero": true,
+     "tanda": "10:31",
+     "marca": 0.006707085503472222,
+     "tp": 2938,
+     "fp": 1018,
+     "fn": 2243
+    }
+   }
+  },
+  "1": {
+   "tabla": {
+    "todas": {
+     "fotos": 10,
+     "iou": 0.49638503962552716,
+     "precision": 0.6745178304337558,
+     "exhaustividad": 0.6527310124171555
+    },
+    "10:31": {
+     "fotos": 3,
+     "iou": 0.3218390804597701,
+     "precision": 0.7194860813704497,
+     "exhaustividad": 0.36801752464403065
+    },
+    "11:18": {
+     "fotos": 5,
+     "iou": 0.5514683422786578,
+     "precision": 0.6457513668182515,
+     "exhaustividad": 0.7906656656656657
+    },
+    "11:25": {
+     "fotos": 2,
+     "iou": 0.553536796978667,
+     "precision": 0.7214794119603539,
+     "exhaustividad": 0.7039657298630493
+    },
+    "por_foto": {
+     "detecta": "8/10",
+     "falsas_alarmas": "0/15"
+    }
+   },
+   "fotos": {
+    "20260910_113020.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_110542.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_103115.jpg": {
+     "acero": true,
+     "tanda": "10:31",
+     "marca": 0.0006120469835069445,
+     "tp": 263,
+     "fp": 98,
+     "fn": 4572
+    },
+    "20260910_111809.jpg": {
+     "acero": true,
+     "tanda": "11:18",
+     "marca": 0.029598659939236112,
+     "tp": 10860,
+     "fp": 6598,
+     "fn": 1353
+    },
+    "20260910_112658.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_103118.jpg": {
+     "acero": true,
+     "tanda": "10:31",
+     "marca": 0.007503933376736111,
+     "tp": 3253,
+     "fp": 1173,
+     "fn": 4991
+    },
+    "20260910_111811.jpg": {
+     "acero": true,
+     "tanda": "11:18",
+     "marca": 0.008695814344618056,
+     "tp": 2533,
+     "fp": 2596,
+     "fn": 1119
+    },
+    "20260910_112851.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_113017.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_113021.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_105901.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0007086859809027778,
+     "tp": 0,
+     "fp": 418,
+     "fn": 0
+    },
+    "20260910_105900.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_115726.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 5.255805121527778e-05,
+     "tp": 0,
+     "fp": 31,
+     "fn": 0
+    },
+    "20260910_115728.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_113124.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_110542-0-.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_111805.jpg": {
+     "acero": true,
+     "tanda": "11:18",
+     "marca": 0.013554890950520834,
+     "tp": 5504,
+     "fp": 2491,
+     "fn": 103
+    },
+    "20260910_112533.jpg": {
+     "acero": true,
+     "tanda": "11:25",
+     "marca": 0.012625800238715278,
+     "tp": 5243,
+     "fp": 2204,
+     "fn": 1584
+    },
+    "20260910_113121.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_112438.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_111812.jpg": {
+     "acero": true,
+     "tanda": "11:18",
+     "marca": 0.017567952473958332,
+     "tp": 6379,
+     "fp": 2181,
+     "fn": 2683
+    },
+    "20260910_111801.jpg": {
+     "acero": true,
+     "tanda": "11:18",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 1434
+    },
+    "20260910_115731.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_112537.jpg": {
+     "acero": true,
+     "tanda": "11:25",
+     "marca": 0.012861463758680556,
+     "tp": 5603,
+     "fp": 1983,
+     "fn": 2977
+    },
+    "20260910_103107.jpg": {
+     "acero": true,
+     "tanda": "10:31",
+     "marca": 0.007719251844618056,
+     "tp": 3204,
+     "fp": 1349,
+     "fn": 1977
+    }
+   }
+  },
+  "2": {
+   "tabla": {
+    "todas": {
+     "fotos": 10,
+     "iou": 0.49443794257072265,
+     "precision": 0.6881262236554186,
+     "exhaustividad": 0.6372362306696122
+    },
+    "10:31": {
+     "fotos": 3,
+     "iou": 0.26762342715650106,
+     "precision": 0.775970695970696,
+     "exhaustividad": 0.2900328587075575
+    },
+    "11:18": {
+     "fotos": 5,
+     "iou": 0.5500622825480005,
+     "precision": 0.6370193503457195,
+     "exhaustividad": 0.8011761761761762
+    },
+    "11:25": {
+     "fotos": 2,
+     "iou": 0.5985197368421052,
+     "precision": 0.7939636363636363,
+     "exhaustividad": 0.7085740247939248
+    },
+    "por_foto": {
+     "detecta": "8/10",
+     "falsas_alarmas": "0/15"
+    }
+   },
+   "fotos": {
+    "20260910_113020.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_110542.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_103115.jpg": {
+     "acero": true,
+     "tanda": "10:31",
+     "marca": 0.00014241536458333334,
+     "tp": 69,
+     "fp": 15,
+     "fn": 4766
+    },
+    "20260910_111809.jpg": {
+     "acero": true,
+     "tanda": "11:18",
+     "marca": 0.030512491861979168,
+     "tp": 11279,
+     "fp": 6718,
+     "fn": 934
+    },
+    "20260910_112658.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_103118.jpg": {
+     "acero": true,
+     "tanda": "10:31",
+     "marca": 0.004781087239583333,
+     "tp": 2349,
+     "fp": 471,
+     "fn": 5895
+    },
+    "20260910_111811.jpg": {
+     "acero": true,
+     "tanda": "11:18",
+     "marca": 0.008453369140625,
+     "tp": 2685,
+     "fp": 2301,
+     "fn": 967
+    },
+    "20260910_112851.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_113017.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_113021.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_105901.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_105900.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_115726.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_115728.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_113124.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_110542-0-.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_111805.jpg": {
+     "acero": true,
+     "tanda": "11:18",
+     "marca": 0.013917711046006944,
+     "tp": 5490,
+     "fp": 2719,
+     "fn": 117
+    },
+    "20260910_112533.jpg": {
+     "acero": true,
+     "tanda": "11:25",
+     "marca": 0.011432223849826388,
+     "tp": 5192,
+     "fp": 1551,
+     "fn": 1635
+    },
+    "20260910_113121.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_112438.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_111812.jpg": {
+     "acero": true,
+     "tanda": "11:18",
+     "marca": 0.017612033420138888,
+     "tp": 6158,
+     "fp": 2612,
+     "fn": 2904
+    },
+    "20260910_111801.jpg": {
+     "acero": true,
+     "tanda": "11:18",
+     "marca": 0.00041368272569444444,
+     "tp": 0,
+     "fp": 244,
+     "fn": 1434
+    },
+    "20260910_115731.jpg": {
+     "acero": false,
+     "tanda": "otra",
+     "marca": 0.0,
+     "tp": 0,
+     "fp": 0,
+     "fn": 0
+    },
+    "20260910_112537.jpg": {
+     "acero": true,
+     "tanda": "11:25",
+     "marca": 0.011879814995659722,
+     "tp": 5725,
+     "fp": 1282,
+     "fn": 2855
+    },
+    "20260910_103107.jpg": {
+     "acero": true,
+     "tanda": "10:31",
+     "marca": 0.006647745768229167,
+     "tp": 2878,
+     "fp": 1043,
+     "fn": 2303
+    }
+   }
+  }
+ }
+}

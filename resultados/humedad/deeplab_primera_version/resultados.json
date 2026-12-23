@@ -1,0 +1,9 @@
+{
+ "dice": 0.582,
+ "iou": 0.41,
+ "precision": 0.71,
+ "recall": 0.493,
+ "auc_foto": 0.902,
+ "detecta": "33/47",
+ "falsas": "7/65"
+}
