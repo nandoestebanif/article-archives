@@ -1,0 +1,68 @@
+
+## modelo_A|no_vistas_20 fotos sin columna predicha: 5 | con columna real: 12 | de esas, sin predecir: []
+  mIoU [0.796 0.686 0.86 ] sin ligero 0.796
+  fondo           [0.952 0.909 0.978] recall 0.98 prec 0.97
+  muro            [0.899 0.857 0.93 ] recall 0.93 prec 0.96
+  muro_ligero     [nan nan nan] recall 0.00 prec 0.00
+  columna         [0.614 0.209 0.713] recall 0.83 prec 0.70
+  banda_concreto  [0.634 0.45  0.737] recall 0.87 prec 0.70
+  ventana         [0.779 0.591 0.948] recall 0.80 prec 0.96
+  puerta          [0.899 0.817 0.963] recall 0.96 prec 0.93
+
+## modelo_A|todas_34 fotos sin columna predicha: 5 | con columna real: 22 | de esas, sin predecir: []
+  mIoU [0.782 0.728 0.848] sin ligero 0.794
+  fondo           [0.96  0.934 0.974] recall 0.98 prec 0.98
+  muro            [0.875 0.821 0.914] recall 0.91 prec 0.96
+  muro_ligero     [0.706 0.485 0.915] recall 0.93 prec 0.75
+  columna         [0.534 0.324 0.704] recall 0.85 prec 0.59
+  banda_concreto  [0.655 0.543 0.744] recall 0.87 prec 0.72
+  ventana         [0.83  0.686 0.94 ] recall 0.87 prec 0.95
+  puerta          [0.913 0.858 0.956] recall 0.96 prec 0.95
+
+## modelo_A|repetidas_14 fotos sin columna predicha: 0 | con columna real: 10 | de esas, sin predecir: []
+  mIoU [0.821 0.771 0.88 ] sin ligero 0.805
+  fondo           [0.969 0.965 0.971] recall 0.98 prec 0.98
+  muro            [0.834 0.689 0.917] recall 0.87 prec 0.95
+  muro_ligero     [0.915 0.915 0.915] recall 0.93 prec 0.98
+  columna         [0.435 0.251 0.739] recall 0.89 prec 0.46
+  banda_concreto  [0.74  0.674 0.833] recall 0.88 prec 0.83
+  ventana         [0.914 0.873 0.953] recall 0.99 prec 0.92
+  puerta          [0.938 0.907 0.959] recall 0.96 prec 0.97
+
+## piloto|no_vistas_20 fotos sin columna predicha: 5 | con columna real: 12 | de esas, sin predecir: []
+  mIoU [0.796 0.682 0.862] sin ligero 0.796
+  fondo           [0.951 0.906 0.978] recall 0.98 prec 0.97
+  muro            [0.9   0.857 0.931] recall 0.93 prec 0.96
+  muro_ligero     [nan nan nan] recall 0.00 prec 0.00
+  columna         [0.622 0.203 0.721] recall 0.83 prec 0.71
+  banda_concreto  [0.634 0.445 0.739] recall 0.86 prec 0.71
+  ventana         [0.769 0.572 0.947] recall 0.79 prec 0.96
+  puerta          [0.901 0.819 0.963] recall 0.96 prec 0.93
+
+## piloto|todas_34 fotos sin columna predicha: 6 | con columna real: 22 | de esas, sin predecir: []
+  mIoU [0.786 0.73  0.852] sin ligero 0.797
+  fondo           [0.96  0.933 0.975] recall 0.98 prec 0.98
+  muro            [0.878 0.825 0.916] recall 0.91 prec 0.96
+  muro_ligero     [0.724 0.508 0.919] recall 0.94 prec 0.76
+  columna         [0.544 0.331 0.71 ] recall 0.85 prec 0.60
+  banda_concreto  [0.656 0.539 0.747] recall 0.86 prec 0.73
+  ventana         [0.823 0.671 0.94 ] recall 0.86 prec 0.95
+  puerta          [0.919 0.863 0.958] recall 0.97 prec 0.95
+
+## piloto|repetidas_14 fotos sin columna predicha: 1 | con columna real: 10 | de esas, sin predecir: []
+  mIoU [0.826 0.777 0.887] sin ligero 0.811
+  fondo           [0.971 0.968 0.973] recall 0.98 prec 0.99
+  muro            [0.84  0.699 0.919] recall 0.88 prec 0.95
+  muro_ligero     [0.919 0.919 0.919] recall 0.94 prec 0.98
+  columna         [0.447 0.266 0.749] recall 0.88 prec 0.48
+  banda_concreto  [0.747 0.685 0.839] recall 0.86 prec 0.85
+  ventana         [0.911 0.869 0.953] recall 0.99 prec 0.92
+  puerta          [0.948 0.932 0.96 ] recall 0.98 prec 0.97
+{'P01 P02': 0.77, 'P03': 0.95, 'P15': 0.9, 'P16': 0.9, 'P18 P19': 0.71, 'P20 P21 P22 P24': 0.83, 'P25': 0.96, 'P26': 0.89, 'P27': 0.45, 'P28 P31 P32 P33': 0.85, 'P29': 0.95, 'P30': 0.9}
+[[98  1  0  0  1  0  0]
+ [ 1 93  0  2  3  1  1]
+ [ 0  0  0  0  0  0  0]
+ [ 4  6  0 83  6  0  1]
+ [ 9  3  0  0 87  0  1]
+ [11  2  0  0  0 80  7]
+ [ 0  1  3  0  0  0 96]]

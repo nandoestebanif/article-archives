@@ -1,0 +1,9 @@
+{'prueba': 1582, 'alb_grieta': 156, 'alb_sana': 154}
+deeplabv3p_effb3_fix   prueba           Dice 0.770 IoU 0.627 P 0.742 R 0.801
+deeplabv3p_effb3_fix   sin compartidas  Dice 0.765 IoU 0.619 P 0.740 R 0.791
+deeplabv3p_effb3_fix   alb_grieta       Dice 0.765 IoU 0.620 P 0.743 R 0.789
+deeplabv3p_effb3_fix   sanas: píxeles falsos 1.792% | fotos con ≥0.05%: 77/154
+deeplab_mampo          prueba           Dice 0.773 IoU 0.630 P 0.758 R 0.789
+deeplab_mampo          sin compartidas  Dice 0.768 IoU 0.623 P 0.756 R 0.780
+deeplab_mampo          alb_grieta       Dice 0.899 IoU 0.817 P 0.894 R 0.904
+deeplab_mampo          sanas: píxeles falsos 0.422% | fotos con ≥0.05%: 6/154
