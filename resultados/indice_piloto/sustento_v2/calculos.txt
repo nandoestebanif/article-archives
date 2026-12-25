@@ -1,0 +1,79 @@
+== O10: P3 y P8 (y además P1) sin croquis = A a D
+P3+P8 E01 media 15.0-15.0  => 12.7-33.3 baja–media (P sin clase única en ficha: [] )
+P3+P8 E02 media 22.2-22.2  => 20.2-40.8 media–alta (P sin clase única en ficha: [] )
+P3+P8 E03 media 26.8-26.8  => 7.5-28.1 baja–media (P sin clase única en ficha: [] )
+P3+P8 E04 alta 38.9-64.4  => 36.0-64.4 alta (P sin clase única en ficha: [3] )
+P3+P8 E05 alta 36.9-64.4  => 24.2-64.4 media–alta (P sin clase única en ficha: [3] )
+P3+P8 E06 alta 54.6-54.6  => 54.3-74.9 alta (P sin clase única en ficha: [] )
+P3+P8 E07 alta 48.7-81.7  => 28.1-81.7 media–alta (P sin clase única en ficha: [] )
+P3+P8 E08 media 23.5-23.5  => 21.2-41.8 media–alta (P sin clase única en ficha: [] )
+P3+P8 E09 alta 51-75  => 51.0-75.0 alta (P sin clase única en ficha: [3, 8] )
+P3+P8 E10 baja 13.4-13.4  => 13.4-34.0 baja–media (P sin clase única en ficha: [] )
+P3+P8 E11 alta 48.4-89.2  => 38.6-89.2 alta (P sin clase única en ficha: [3, 8] )
+P3+P8 E12 alta 39.9-68.6  => 28.5-69.9 media–alta (P sin clase única en ficha: [3] )
+P3+P8 E13 alta 37.6-37.6  => 35.6-56.2 alta (P sin clase única en ficha: [] )
+P3+P8 E14 media 25.8-32.4  => 25.5-52.7 media–alta (P sin clase única en ficha: [] )
+P3+P8 E15 baja 13.7-13.7  => 13.7-34.3 baja–media (P sin clase única en ficha: [] )
+P3+P8 E16 alta 54.9-72.5  => 52.0-72.5 alta (P sin clase única en ficha: [] )
+P3+P8 E17 media 17.0-34.6  => 15.4-35.9 media–alta (P sin clase única en ficha: [] )
+P3+P8 {'media->baja–media': ['E01', 'E03'], 'media->media–alta': ['E02', 'E08', 'E14', 'E17'], 'alta->alta': ['E04', 'E06', 'E09', 'E11', 'E13', 'E16'], 'alta->media–alta': ['E05', 'E07', 'E12'], 'baja->baja–media': ['E10', 'E15']}
+P1+P3+P8 E01 media 15.0-15.0  => 11.4-43.8 baja–alta (P sin clase única en ficha: [] )
+P1+P3+P8 E02 media 22.2-22.2  => 18.9-51.3 media–alta (P sin clase única en ficha: [] )
+P1+P3+P8 E03 media 26.8-26.8  => 6.2-38.6 baja–alta (P sin clase única en ficha: [] )
+P1+P3+P8 E04 alta 38.9-64.4  => 30.7-70.9 media–alta (P sin clase única en ficha: [3] )
+P1+P3+P8 E05 alta 36.9-64.4  => 18.9-70.9 media–alta (P sin clase única en ficha: [3] )
+P1+P3+P8 E06 alta 54.6-54.6  => 49.0-81.4 alta (P sin clase única en ficha: [] )
+P1+P3+P8 E07 alta 48.7-81.7  => 28.1-81.7 media–alta (P sin clase única en ficha: [1] )
+P1+P3+P8 E08 media 23.5-23.5  => 21.2-53.6 media–alta (P sin clase única en ficha: [] )
+P1+P3+P8 E09 alta 51-75  => 39.2-75.0 alta (P sin clase única en ficha: [3, 8] )
+P1+P3+P8 E10 baja 13.4-13.4  => 12.1-44.4 baja–alta (P sin clase única en ficha: [] )
+P1+P3+P8 E11 alta 48.4-89.2  => 26.8-89.2 media–alta (P sin clase única en ficha: [3, 8] )
+P1+P3+P8 E12 alta 39.9-68.6  => 27.2-80.4 media–alta (P sin clase única en ficha: [3] )
+P1+P3+P8 E13 alta 37.6-37.6  => 34.3-66.7 media–alta (P sin clase única en ficha: [] )
+P1+P3+P8 E14 media 25.8-32.4  => 25.5-52.7 media–alta (P sin clase única en ficha: [1] )
+P1+P3+P8 E15 baja 13.7-13.7  => 13.7-46.1 baja–alta (P sin clase única en ficha: [] )
+P1+P3+P8 E16 alta 54.9-72.5  => 46.7-79.0 alta (P sin clase única en ficha: [] )
+P1+P3+P8 E17 media 17.0-34.6  => 14.1-46.4 baja–alta (P sin clase única en ficha: [] )
+P1+P3+P8 {'media->baja–alta': ['E01', 'E03', 'E17'], 'media->media–alta': ['E02', 'E08', 'E14'], 'alta->media–alta': ['E04', 'E05', 'E07', 'E11', 'E12', 'E13'], 'alta->alta': ['E06', 'E09', 'E16'], 'baja->baja–alta': ['E10', 'E15']}
+== O09: E10, ejemplo (croquis modelo 6)
+Ax 1.034 Ay 2.571 Am 4.17
+(0.004061254322339725, 1, 270, 'ind', (1.9222381244810511, 2.6540612543223396), (0.8397720000000001, 0.019875, 2.488050314465409), 2.0371183311572794)
+(0.01669621650491182, 1, 275, 'ind', (1.9076546760067465, 2.633303783495088), (0.8469900000000001, 0.019875, 2.488050314465409), 2.022764816085861)
+(0.025177308696930467, 1, 265, 'ind', (1.93707271461599, 2.6751773086969304), (0.8325540000000001, 0.019875, 2.488050314465409), 2.0516998697591897)
+(0.03710419104157214, 1, 280, 'ind', (1.893316007556552, 2.6128958089584278), (0.8542080000000001, 0.019875, 2.488050314465409), 2.008633988815927)
+E10 {1: ('B', 1.31), 2: ('A', 0.0), 3: ('A', 0.0), 4: ('C', 4.9), 5: ('A', 0.0), 6: ('C', 3.27), 7: ('A', 0.0), 8: ('A', 0.0), 9: ('B', 3.92), 10: ('A', 0.0), 11: ('A', 0.0)} suma Iv 51.25 Ivn 13.398692810457515
+== O08: esfuerzo resistente GNDT frente a E.070 (MPa), muro de 3 m
+v'm 0.5 sigma 0.05 GNDT 0.266 GNDT 0.35 0.191 E.070 a=1 0.262 (+2%) a=0.5 0.137 (+95%) 0.35 vs a=.5 (+40%)
+v'm 0.5 sigma 0.1 GNDT 0.281 GNDT 0.35 0.206 E.070 a=1 0.273 (+3%) a=0.5 0.148 (+90%) 0.35 vs a=.5 (+39%)
+v'm 0.5 sigma 0.2 GNDT 0.31 GNDT 0.35 0.232 E.070 a=1 0.296 (+5%) a=0.5 0.171 (+81%) 0.35 vs a=.5 (+36%)
+v'm 0.5 sigma 0.3 GNDT 0.335 GNDT 0.35 0.256 E.070 a=1 0.319 (+5%) a=0.5 0.194 (+73%) 0.35 vs a=.5 (+32%)
+v'm 0.8 sigma 0.05 GNDT 0.416 GNDT 0.35 0.296 E.070 a=1 0.412 (+1%) a=0.5 0.212 (+97%) 0.35 vs a=.5 (+40%)
+v'm 0.8 sigma 0.1 GNDT 0.432 GNDT 0.35 0.312 E.070 a=1 0.423 (+2%) a=0.5 0.223 (+94%) 0.35 vs a=.5 (+40%)
+v'm 0.8 sigma 0.2 GNDT 0.462 GNDT 0.35 0.34 E.070 a=1 0.446 (+4%) a=0.5 0.246 (+88%) 0.35 vs a=.5 (+38%)
+v'm 0.8 sigma 0.3 GNDT 0.49 GNDT 0.35 0.367 E.070 a=1 0.469 (+4%) a=0.5 0.269 (+82%) 0.35 vs a=.5 (+36%)
+== O16: grietas sin originales compartidos, IC por imagen
+['deeplabv3p_effb3_fix', 'deeplab_mampo']
+deeplabv3p_effb3_fix 1582 1582 Dice IoU P R [(np.float64(0.77), np.float64(0.76), np.float64(0.78)), (np.float64(0.627), np.float64(0.613), np.float64(0.639)), (np.float64(0.742), np.float64(0.731), np.float64(0.754)), (np.float64(0.801), np.float64(0.785), np.float64(0.816))]
+deeplabv3p_effb3_fix sin compartidas 945 Dice IoU P R [(np.float64(0.765), np.float64(0.748), np.float64(0.78)), (np.float64(0.619), np.float64(0.597), np.float64(0.64)), (np.float64(0.74), np.float64(0.724), np.float64(0.755)), (np.float64(0.791), np.float64(0.763), np.float64(0.817))]
+deeplab_mampo 1582 1582 Dice IoU P R [(np.float64(0.773), np.float64(0.763), np.float64(0.783)), (np.float64(0.63), np.float64(0.617), np.float64(0.644)), (np.float64(0.758), np.float64(0.745), np.float64(0.768)), (np.float64(0.789), np.float64(0.774), np.float64(0.804))]
+deeplab_mampo sin compartidas 945 Dice IoU P R [(np.float64(0.768), np.float64(0.751), np.float64(0.784)), (np.float64(0.623), np.float64(0.601), np.float64(0.644)), (np.float64(0.756), np.float64(0.74), np.float64(0.772)), (np.float64(0.78), np.float64(0.752), np.float64(0.806))]
+== O24/O26: intervalos exactos (Clopper-Pearson)
+6 6 [54.1, 100]
+0 19 [0, 17.6]
+4 11 [10.9, 69.2]
+8 10 [44.4, 97.5]
+9 10 [55.5, 99.7]
+0 15 [0, 21.8]
+26 47 [40.1, 69.8]
+46 48 [85.7, 99.5]
+1 52 [0.0, 10.3]
+8 27 [13.8, 50.2]
+== O25: humedad, puntajes por foto
+s0_original 112 [('grupo', 'humedad'), ('foto', 'IMG_3396'), ('area_humedad', '0.06411997477213542')]
+{ "anotacion": "original", "semilla": 0, "particion": "runs_local\\humedad_datos\\particion_humedad_v3.csv", "dice": 0.669, "iou": 0.503, "precision": 0.669, "recall": 0.669, "auc_foto": 0.656, "detecta": "10/47", "falsas": "7/65"}
+s1_original 112 [('grupo', 'humedad'), ('foto', 'IMG_3396'), ('area_humedad', '0.049532572428385414')]
+{ "anotacion": "original", "semilla": 1, "particion": "runs_local\\humedad_datos\\particion_humedad_v3.csv", "dice": 0.679, "iou": 0.514, "precision": 0.701, "recall": 0.659, "auc_foto": 0.698, "detecta": "10/47", "falsas": "7/65"}
+s2_original 112 [('grupo', 'humedad'), ('foto', 'IMG_3396'), ('area_humedad', '0.04833857218424479')]
+{ "anotacion": "original", "semilla": 2, "particion": "runs_local\\humedad_datos\\particion_humedad_v3.csv", "dice": 0.679, "iou": 0.514, "precision": 0.689, "recall": 0.669, "auc_foto": 0.673, "detecta": "10/47", "falsas": "7/65"}
+== O29: cota del 45%
+0.44886363636363635 0.35827664399092973 0.5600907029478458
