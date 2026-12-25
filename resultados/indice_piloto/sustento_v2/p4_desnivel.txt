@@ -1,0 +1,17 @@
+E01 155626 P4 D (15.0, 15.0) sin contorno
+E02 162638 P4 B (22.2, 22.2) sin contorno
+E03 164640 P4 A (26.8, 26.8) sin contorno
+E04 164558 P4 D (38.9, 64.4) IoU 1.00 huella 260 pendiente 19.9 desnivel 1.39 | si P4=B: 31.1-56.6 media/alta | si P4=C: 35.0-60.5 media/alta
+E05 172032 P4 B (36.9, 64.4) IoU 1.00 huella 319 pendiente 16.5 desnivel 1.02
+E06 154857 P4 D (54.6, 54.6) IoU 1.00 huella 205 pendiente 17.1 desnivel 3.86 | si P4=B: 46.8-46.8 alta/alta | si P4=C: 50.7-50.7 alta/alta
+E07 174748 P4 D (48.7, 81.7) IoU 1.00 huella 296 pendiente 31.0 desnivel 5.83 | si P4=B: 40.9-73.9 alta/alta | si P4=C: 44.8-77.8 alta/alta
+E08 163258 P4 B (23.5, 23.5) IoU 1.00 huella 214 pendiente 22.3 desnivel 2.83
+E09 172842 P4 None (51, 75) IoU 1.00 huella 371 pendiente None desnivel None
+E10 151508 P4 C (13.4, 13.4) IoU 0.90 huella 401 pendiente None desnivel None
+E11 165301 P4 D (48.4, 89.2) IoU 0.96 huella 296 pendiente 31.0 desnivel 5.83 | si P4=B: 40.6-81.4 alta/alta | si P4=C: 44.5-85.3 alta/alta
+E12 172242 P4 D (39.9, 68.6) IoU 1.00 huella 297 pendiente 32.6 desnivel 1.46 | si P4=B: 32.1-60.8 media/alta | si P4=C: 36.0-64.7 alta/alta
+E13 174000 P4 D (37.6, 37.6) IoU 1.00 huella 311 pendiente 18.1 desnivel 1.81 | si P4=B: 29.8-29.8 media/media | si P4=C: 33.7-33.7 media/media
+E14 155439 P4 B (25.8, 32.4) IoU 1.00 huella 204 pendiente 22.3 desnivel 2.06
+E15 165451 P4 B (13.7, 13.7) IoU 1.00 huella 220 pendiente 22.1 desnivel 1.62
+E16 170621 P4 D (54.9, 72.5) sin contorno
+E17 172724 P4 B (17.0, 34.6) sin contorno

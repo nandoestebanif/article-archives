@@ -1,0 +1,189 @@
+{
+ "E01": {
+  "lo": 15.0,
+  "hi": 15.0,
+  "cl": "media",
+  "dlo": 7.2,
+  "dhi": 15.0,
+  "dcl": "No determinable (baja\u2013media)",
+  "slo": 4.9,
+  "shi": 33.3,
+  "scl": "No determinable (baja\u2013media)"
+ },
+ "E02": {
+  "lo": 22.2,
+  "hi": 22.2,
+  "cl": "media",
+  "dlo": 22.2,
+  "dhi": 22.2,
+  "dcl": "media",
+  "slo": 20.2,
+  "shi": 40.8,
+  "scl": "No determinable (media\u2013alta)"
+ },
+ "E03": {
+  "lo": 26.8,
+  "hi": 26.8,
+  "cl": "media",
+  "dlo": 26.8,
+  "dhi": 26.8,
+  "dcl": "media",
+  "slo": 7.5,
+  "shi": 28.1,
+  "scl": "No determinable (baja\u2013media)"
+ },
+ "E04": {
+  "lo": 38.9,
+  "hi": 64.4,
+  "cl": "alta",
+  "dlo": 31.1,
+  "dhi": 64.4,
+  "dcl": "No determinable (media\u2013alta)",
+  "slo": 28.1,
+  "shi": 64.4,
+  "scl": "No determinable (media\u2013alta)"
+ },
+ "E05": {
+  "lo": 36.9,
+  "hi": 64.4,
+  "cl": "alta",
+  "dlo": 36.9,
+  "dhi": 72.24313725490197,
+  "dcl": "alta",
+  "slo": 24.2,
+  "shi": 72.2,
+  "scl": "No determinable (media\u2013alta)"
+ },
+ "E06": {
+  "lo": 54.6,
+  "hi": 54.6,
+  "cl": "alta",
+  "dlo": 46.8,
+  "dhi": 54.6,
+  "dcl": "alta",
+  "slo": 46.4,
+  "shi": 74.9,
+  "scl": "alta"
+ },
+ "E07": {
+  "lo": 48.7,
+  "hi": 81.7,
+  "cl": "alta",
+  "dlo": 39.9,
+  "dhi": 81.7,
+  "dcl": "alta",
+  "slo": 19.3,
+  "shi": 81.7,
+  "scl": "No determinable (media\u2013alta)"
+ },
+ "E08": {
+  "lo": 23.5,
+  "hi": 23.5,
+  "cl": "media",
+  "dlo": 23.5,
+  "dhi": 23.5,
+  "dcl": "media",
+  "slo": 21.2,
+  "shi": 41.8,
+  "scl": "No determinable (media\u2013alta)"
+ },
+ "E09": {
+  "lo": 51,
+  "hi": 75,
+  "cl": "alta",
+  "dlo": 51,
+  "dhi": 75,
+  "dcl": "alta",
+  "slo": 51.0,
+  "shi": 75.0,
+  "scl": "alta"
+ },
+ "E10": {
+  "lo": 13.4,
+  "hi": 13.4,
+  "cl": "baja",
+  "dlo": 13.4,
+  "dhi": 13.4,
+  "dcl": "baja",
+  "slo": 13.4,
+  "shi": 34.0,
+  "scl": "No determinable (baja\u2013media)"
+ },
+ "E11": {
+  "lo": 48.4,
+  "hi": 89.2,
+  "cl": "alta",
+  "dlo": 39.6,
+  "dhi": 89.2,
+  "dcl": "alta",
+  "slo": 29.8,
+  "shi": 89.2,
+  "scl": "No determinable (media\u2013alta)"
+ },
+ "E12": {
+  "lo": 39.9,
+  "hi": 68.6,
+  "cl": "alta",
+  "dlo": 36.0,
+  "dhi": 68.6,
+  "dcl": "alta",
+  "slo": 24.5,
+  "shi": 69.9,
+  "scl": "No determinable (media\u2013alta)"
+ },
+ "E13": {
+  "lo": 37.6,
+  "hi": 37.6,
+  "cl": "alta",
+  "dlo": 29.8,
+  "dhi": 37.6,
+  "dcl": "No determinable (media\u2013alta)",
+  "slo": 27.8,
+  "shi": 56.2,
+  "scl": "No determinable (media\u2013alta)"
+ },
+ "E14": {
+  "lo": 25.8,
+  "hi": 32.4,
+  "cl": "media",
+  "dlo": 25.8,
+  "dhi": 32.4,
+  "dcl": "media",
+  "slo": 25.5,
+  "shi": 52.7,
+  "scl": "No determinable (media\u2013alta)"
+ },
+ "E15": {
+  "lo": 13.7,
+  "hi": 13.7,
+  "cl": "baja",
+  "dlo": 13.7,
+  "dhi": 13.7,
+  "dcl": "baja",
+  "slo": 13.7,
+  "shi": 34.3,
+  "scl": "No determinable (baja\u2013media)"
+ },
+ "E16": {
+  "lo": 54.9,
+  "hi": 72.5,
+  "cl": "alta",
+  "dlo": 47.1,
+  "dhi": 72.5,
+  "dcl": "alta",
+  "slo": 44.1,
+  "shi": 72.5,
+  "scl": "alta"
+ },
+ "E17": {
+  "lo": 17.0,
+  "hi": 34.6,
+  "cl": "media",
+  "dlo": 17.0,
+  "dhi": 34.6,
+  "dcl": "media",
+  "slo": 15.4,
+  "shi": 35.9,
+  "scl": "No determinable (media\u2013alta)"
+ }
+}
